@@ -2,7 +2,7 @@
 
 Application support and systems specialist in Cairo, Egypt. I keep business systems running and fix the quiet failures: a permission that should not be there, a store that stops taking orders the week of a launch, a printer only one machine can see.
 
-**Focus:** Odoo / ERP on the functional track, with e-commerce operations as the supporting skill: WooCommerce, Shopify, Zid and Salla. Based in Egypt, open to Saudi Arabia.
+**Focus:** Odoo / ERP on the functional track, with e-commerce operations as the supporting skill: WooCommerce and Shopify. Based in Egypt, open to Saudi Arabia.
 
 ---
 
